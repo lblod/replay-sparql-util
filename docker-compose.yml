@@ -2,9 +2,10 @@
 #
 # The script uses these defaults (see replay_sparql.py --help):
 #   * Elasticsearch: http://elasticsearch:9200
-#   * Index: the first index found with prefix 'http-log-'
+#   * Index: with --from, as below, every index with prefix 'http-log-';
+#     without it the most recent of them
 #   * SPARQL endpoint: http://virtuoso:8890/sparql
-#   * Host filter: virtuoso:8890
+#   * Service filter: virtuoso
 # So no configuration is needed as long as containers with the network
 # aliases 'elasticsearch' and 'virtuoso' are attached to the network below.
 #
